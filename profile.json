@@ -1,0 +1,19 @@
+{
+  "username": "Leo-luxy",
+  "display_name": "Leo Lu",
+  "affiliation": "SUN YAT-SEN UNIVERSITY",
+  "badge_label": "github.com/Leo-luxy",
+  "badge_url": "https://github.com/Leo-luxy",
+  "headline": "AI Applications · AI Agents · Quantitative Equity Research",
+  "bio": "Sun Yat-sen University · Always be lazy — automating equity research & agentic workflows",
+  "tech_stack": [
+    { "label": "Python", "color": "#3572A5" },
+    { "label": "TypeScript", "color": "#3178c6" },
+    { "label": "JavaScript", "color": "#eab308" },
+    { "label": "Node.js", "color": "#16a34a" },
+    { "label": "AI Agents", "color": "#2563eb" },
+    { "label": "Quant & A-Share", "color": "#0891b2" }
+  ],
+  "exclude_language_repos": ["Leo-luxy"],
+  "cadence_weeks": 16
+}

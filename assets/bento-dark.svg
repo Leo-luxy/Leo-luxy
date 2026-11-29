@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="364" viewBox="0 0 840 364" role="img" aria-label="Leo Lu GitHub Bento Overview">
+  <defs>
+    <linearGradient id="card-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#131820" />
+    </linearGradient>
+    <linearGradient id="area-grad-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.02" />
+    </linearGradient>
+    <clipPath id="lang-bar-clip-dark">
+      <rect x="26.0" y="254.0" width="366.0" height="8.0" rx="4" />
+    </clipPath>
+  </defs>
+
+  <!-- 卡片 1：顶部个人名片 -->
+  <rect x="4" y="4" width="832" height="172" rx="16" fill="url(#card-bg-dark)" stroke="#30363d" stroke-width="1" />
+  <circle cx="32" cy="31" r="4" fill="#34d399" />
+  <text x="43" y="34.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#8b949e">SUN YAT-SEN UNIVERSITY</text>
+
+  <g transform="translate(663, 20)">
+    <rect width="149" height="24" rx="12" fill="#172554" stroke="#1e40af" stroke-width="1" />
+    <text x="74.5" y="15.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#93c5fd">github.com/Leo-luxy ↗</text>
+  </g>
+
+  <text x="28" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#f0f6fc">Leo Lu</text>
+  <text x="129.3" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#8b949e">@Leo-luxy</text>
+  <text x="28" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f0f6fc">AI Applications · AI Agents · Quantitative Equity Research</text>
+  <text x="28" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e">Sun Yat-sen University · Always be lazy — automating equity research &amp; agentic workflows</text>
+  <g transform="translate(28.0, 132.0)"><rect width="77" height="26.0" rx="13" fill="#21262d" stroke="#30363d" stroke-width="1" /><circle cx="14" cy="13.0" r="3.5" fill="#3572A5" /><text x="23" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#c9d1d9">Python</text></g><g transform="translate(113.0, 132.0)"><rect width="101" height="26.0" rx="13" fill="#21262d" stroke="#30363d" stroke-width="1" /><circle cx="14" cy="13.0" r="3.5" fill="#3178c6" /><text x="23" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#c9d1d9">TypeScript</text></g><g transform="translate(222.0, 132.0)"><rect width="101" height="26.0" rx="13" fill="#21262d" stroke="#30363d" stroke-width="1" /><circle cx="14" cy="13.0" r="3.5" fill="#eab308" /><text x="23" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#c9d1d9">JavaScript</text></g><g transform="translate(331.0, 132.0)"><rect width="78" height="26.0" rx="13" fill="#21262d" stroke="#30363d" stroke-width="1" /><circle cx="14" cy="13.0" r="3.5" fill="#16a34a" /><text x="23" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#c9d1d9">Node.js</text></g><g transform="translate(417.0, 132.0)"><rect width="92" height="26.0" rx="13" fill="#21262d" stroke="#30363d" stroke-width="1" /><circle cx="14" cy="13.0" r="3.5" fill="#2563eb" /><text x="23" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#c9d1d9">AI Agents</text></g><g transform="translate(517.0, 132.0)"><rect width="133" height="26.0" rx="13" fill="#21262d" stroke="#30363d" stroke-width="1" /><circle cx="14" cy="13.0" r="3.5" fill="#0891b2" /><text x="23" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#c9d1d9">Quant &amp; A-Share</text></g>
+
+  <!-- 卡片 2：代码语言分布 -->
+  <rect x="4" y="188" width="410" height="172" rx="16" fill="url(#card-bg-dark)" stroke="#30363d" stroke-width="1" />
+  <text x="26" y="217" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f0f6fc">Code Distribution</text>
+  <text x="392" y="217" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8b949e">6 public repos</text>
+  <text x="26" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#8b949e">Weighted by codebase size across owned repositories</text>
+
+  <rect x="26.0" y="254.0" width="366.0" height="8.0" rx="4" fill="#21262d" />
+  <g clip-path="url(#lang-bar-clip-dark)">
+    <rect x="26.00" y="254.0" width="281.51" height="8.0" fill="#3572A5" /><rect x="307.51" y="254.0" width="31.36" height="8.0" fill="#f1e05a" /><rect x="338.87" y="254.0" width="29.29" height="8.0" fill="#e34c26" /><rect x="368.16" y="254.0" width="15.22" height="8.0" fill="#3178c6" /><rect x="383.38" y="254.0" width="8.40" height="8.0" fill="#663399" /><rect x="391.78" y="254.0" width="0.22" height="8.0" fill="#701516" />
+  </g>
+  <circle cx="30.0" cy="277.5" r="3.5" fill="#3572A5" /><text x="39.0" y="281.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">Python</text><text x="200.0" y="281.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8b949e">76.9%</text><circle cx="222.0" cy="277.5" r="3.5" fill="#f1e05a" /><text x="231.0" y="281.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">JavaScript</text><text x="392.0" y="281.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8b949e">8.6%</text><circle cx="30.0" cy="295.5" r="3.5" fill="#e34c26" /><text x="39.0" y="299.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">HTML</text><text x="200.0" y="299.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8b949e">8.0%</text><circle cx="222.0" cy="295.5" r="3.5" fill="#3178c6" /><text x="231.0" y="299.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">TypeScript</text><text x="392.0" y="299.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8b949e">4.2%</text><circle cx="30.0" cy="313.5" r="3.5" fill="#663399" /><text x="39.0" y="317.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">CSS</text><text x="200.0" y="317.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8b949e">2.3%</text><circle cx="222.0" cy="313.5" r="3.5" fill="#701516" /><text x="231.0" y="317.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">Ruby</text><text x="392.0" y="317.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8b949e">0.1%</text>
+
+  <line x1="26" y1="330" x2="392" y2="330" stroke="#262c36" stroke-width="1" />
+  <text x="26" y="347" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8b949e">Source: GitHub API</text>
+  <text x="392" y="347" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8b949e">Synced 2026-11-29</text>
+
+  <!-- 卡片 3：工程活跃度与近期曲线 -->
+  <rect x="426" y="188" width="410" height="172" rx="16" fill="url(#card-bg-dark)" stroke="#30363d" stroke-width="1" />
+  <text x="450" y="217" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f0f6fc">Engineering Activity</text>
+  <text x="758.4" y="217" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#60a5fa">Recent</text>
+  <text x="812.0" y="217" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8b949e">Cadence</text>
+
+  <text x="450.0" y="254" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#f0f6fc">110</text><text x="450.0" y="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8b949e">Contributions</text><text x="574.0" y="254" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#f0f6fc">22</text><text x="574.0" y="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8b949e">Active Days</text><text x="698.0" y="254" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#f0f6fc">6</text><text x="698.0" y="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8b949e">Public Repos</text>
+
+  <line x1="450" y1="294" x2="812" y2="294" stroke="#262c36" stroke-width="1" stroke-dasharray="3 3" />
+  <line x1="450" y1="318" x2="812" y2="318" stroke="#262c36" stroke-width="1" />
+  <path d="M 450.00 318.00 C 454.02 318.00, 466.09 318.00, 474.13 318.00 C 482.18 318.00, 490.22 318.00, 498.27 318.00 C 506.31 318.00, 514.36 318.00, 522.40 318.00 C 530.44 318.00, 538.49 318.00, 546.53 318.00 C 554.58 318.00, 562.62 318.00, 570.67 318.00 C 578.71 316.06, 586.76 306.33, 594.80 306.33 C 602.84 306.33, 610.89 316.06, 618.93 318.00 C 626.98 318.00, 635.02 318.00, 643.07 318.00 C 651.11 318.00, 659.16 318.00, 667.20 318.00 C 675.24 318.00, 683.29 318.00, 691.33 318.00 C 699.38 315.67, 707.42 305.17, 715.47 304.00 C 723.51 302.83, 731.56 311.39, 739.60 311.00 C 747.64 310.61, 755.69 305.17, 763.73 301.67 C 771.78 298.17, 779.82 290.00, 787.87 290.00 C 795.91 291.94, 807.98 309.44, 812.00 313.33 L 812.00 318.00 L 450.00 318.00 Z" fill="url(#area-grad-dark)" />
+  <path d="M 450.00 318.00 C 454.02 318.00, 466.09 318.00, 474.13 318.00 C 482.18 318.00, 490.22 318.00, 498.27 318.00 C 506.31 318.00, 514.36 318.00, 522.40 318.00 C 530.44 318.00, 538.49 318.00, 546.53 318.00 C 554.58 318.00, 562.62 318.00, 570.67 318.00 C 578.71 316.06, 586.76 306.33, 594.80 306.33 C 602.84 306.33, 610.89 316.06, 618.93 318.00 C 626.98 318.00, 635.02 318.00, 643.07 318.00 C 651.11 318.00, 659.16 318.00, 667.20 318.00 C 675.24 318.00, 683.29 318.00, 691.33 318.00 C 699.38 315.67, 707.42 305.17, 715.47 304.00 C 723.51 302.83, 731.56 311.39, 739.60 311.00 C 747.64 310.61, 755.69 305.17, 763.73 301.67 C 771.78 298.17, 779.82 290.00, 787.87 290.00 C 795.91 291.94, 807.98 309.44, 812.00 313.33" fill="none" stroke="#60a5fa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="812.00" cy="313.33" r="4.2" fill="#60a5fa" stroke="#161b22" stroke-width="2" />
+
+  <line x1="450" y1="330" x2="812" y2="330" stroke="#262c36" stroke-width="1" />
+  <text x="450" y="347" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8b949e">Weekly commit &amp; push cadence</text>
+  <text x="812" y="347" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8b949e">UTC · Auto-updated</text>
+</svg>
