@@ -43,7 +43,7 @@
 
   <line x1="26" y1="330" x2="392" y2="330" stroke="#262c36" stroke-width="1" />
   <text x="26" y="347" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8b949e">Source: GitHub GraphQL API</text>
-  <text x="392" y="347" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8b949e">Synced 2026-12-09</text>
+  <text x="392" y="347" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8b949e">Synced 2026-12-10</text>
 
   <!-- 卡片 3：工程活跃度与近期曲线 -->
   <rect x="426" y="188" width="410" height="172" rx="16" fill="url(#card-bg-dark)" stroke="#30363d" stroke-width="1" />
